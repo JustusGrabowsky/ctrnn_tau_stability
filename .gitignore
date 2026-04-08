@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Results, figures, plots
+results/
+figures/
+plots/
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
